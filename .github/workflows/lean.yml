@@ -1,0 +1,85 @@
+name: Lean check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "lean/**"
+      - lean-toolchain
+      - sources.json
+      - verify.py
+      - .github/workflows/lean.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # The statement and the 33 reductions. Everything else imports them.
+  base:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    outputs:
+      steps: ${{ steps.list.outputs.steps }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install Lean and Mathlib
+        run: bash .github/setup.sh
+      - name: Compare the files with the originals of 10 December 2026
+        run: python3 check_sources.py --online
+      - id: list
+        run: echo "steps=$(python3 verify.py --list)" >> "$GITHUB_OUTPUT"
+      - name: Compile the statement and the reductions
+        run: |
+          for file in $(cd lean && ls OMAReductions/*.lean); do
+            name=${file%.lean}
+            python3 -u verify.py "$RUNNER_TEMP/mathlib" --only "${name//\//.}"
+          done
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: base
+          path: build
+          retention-days: 1
+
+  # One job for each of the 71 proof files.
+  step:
+    needs: base
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        module: ${{ fromJSON(needs.base.outputs.steps) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install Lean and Mathlib
+        run: bash .github/setup.sh
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: base
+          path: build
+      - name: Compile ${{ matrix.module }}
+        run: python3 -u verify.py "$RUNNER_TEMP/mathlib" --only "${{ matrix.module }}"
+      - name: Keep only this step
+        run: rm -rf build/OMAStatements build/OMAReductions
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ${{ matrix.module }}
+          path: build
+          retention-days: 1
+
+  # The joined theorem, the conjecture, the type of the statement and the axioms.
+  verify:
+    needs: step
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install Lean and Mathlib
+        run: bash .github/setup.sh
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          path: build
+          merge-multiple: true
+      - name: Join all parts and check the final theorems
+        run: python3 -u verify.py "$RUNNER_TEMP/mathlib"

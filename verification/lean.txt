@@ -1,0 +1,119 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Every file was compiled once, on top of the compiled files it imports. Times are UTC.
+
+1/107 OMAStatements/S_mo_234062 255 s, finished 24 December, 13:39:07, sha256 56e78e8bfb2a2416
+2/107 OMAReductions/R_mo_234062_R2 67 s, finished 24 December, 13:47:45, sha256 6187c624c8173236
+3/107 OMAReductions/R_mo_234062_R2_H3_R1 159 s, finished 24 December, 13:57:15, sha256 3cef9030dd59f606
+4/107 OMAReductions/R_mo_234062_R2_H3_R1_H1_R1 190 s, finished 24 December, 14:10:19, sha256 4da653ea59bec216
+5/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1 179 s, finished 24 December, 14:16:22, sha256 9177433f2d98d49b
+6/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1 94 s, finished 24 December, 14:21:32, sha256 f22d94705d0e81c6
+7/107 OMAReductions/R_mo_234062_R2_H3_R1_H1_R1_H2_R1 162 s, finished 24 December, 14:34:30, sha256 4ff3cb49631f0584
+8/107 OMAReductions/R_mo_234062_R2_H3_R1_H1_R1_H3_R1 95 s, finished 24 December, 14:37:30, sha256 12de30074fa646d2
+9/107 OMAReductions/R_mo_234062_R2_H3_R1_H1_R1_H4_R1 65 s, finished 24 December, 14:42:09, sha256 367dfc76caa32a5d
+10/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H1_R1 70 s, finished 24 December, 14:43:55, sha256 4d54ba7c826ac041
+11/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H2_R1 65 s, finished 24 December, 14:45:32, sha256 b95f34696565ab1b
+12/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H3_R1 64 s, finished 24 December, 14:47:40, sha256 8695b82119ee5f1a
+13/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H4_R1 61 s, finished 24 December, 14:49:07, sha256 b411cc38be018c14
+14/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H1_R1 65 s, finished 24 December, 14:50:43, sha256 e442e8bf0f868587
+15/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H2_R1 61 s, finished 24 December, 14:52:14, sha256 86e39e5df697c4ec
+16/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H3_R1 64 s, finished 24 December, 14:53:44, sha256 4b76c257c8487966
+17/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H1_R1_H1_R1 61 s, finished 24 December, 14:55:22, sha256 c9ff1cd27ab384b9
+18/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H1_R1_H2_R1 60 s, finished 24 December, 14:56:25, sha256 76f6964c9680a1ca
+19/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H1_R1_H3_R1 61 s, finished 24 December, 14:57:29, sha256 09f2c1ae8d5e2397
+20/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H1_R1_H4_R1 62 s, finished 24 December, 14:58:34, sha256 bb7b40bb9e352548
+21/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H3_R1_H1_R1 65 s, finished 24 December, 14:59:42, sha256 06b74732eb925859
+22/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H3_R1_H2_R1 75 s, finished 24 December, 15:00:59, sha256 2984a0b0563faf59
+23/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H3_R1_H3_R1 76 s, finished 24 December, 15:02:20, sha256 cd25b85fe83ce029
+24/107 OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H4_R1_H4_R1 69 s, finished 24 December, 15:03:33, sha256 0ed0b6892f325612
+25/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H1_R1_H1_R1 71 s, finished 24 December, 15:04:47, sha256 5f9fc606541a0447
+26/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H1_R1_H2_R1 65 s, finished 24 December, 15:05:55, sha256 8dc08a6bb42a051f
+27/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H1_R1_H3_R1 64 s, finished 24 December, 15:07:03, sha256 a5feebbe18f6334d
+28/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H2_R1_H1_R1 61 s, finished 24 December, 15:08:08, sha256 e39872805ae8c803
+29/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H2_R1_H2_R1 61 s, finished 24 December, 15:09:11, sha256 157824d44ee31270
+30/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H2_R1_H3_R1 55 s, finished 24 December, 15:10:10, sha256 be31f2da09928858
+31/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H2_R1_H4_R1 60 s, finished 24 December, 15:11:12, sha256 0caba4522e0b0a96
+32/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H3_R1_H1_R1 62 s, finished 24 December, 15:12:18, sha256 ee2f6a23165bd5d3
+33/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H3_R1_H2_R1 60 s, finished 24 December, 15:13:21, sha256 a241581998f8299d
+34/107 OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H3_R1_H3_R1 63 s, finished 24 December, 15:14:26, sha256 a31b0586b087d4d4
+35/107 Steps/R2_H2 132 s, finished 24 December, 15:16:42, sha256 a172335b44e98c79
+36/107 Steps/R2_H1 486 s, finished 24 December, 15:24:51, sha256 5581c3fdd4abe7f5
+37/107 Steps/R2_H3_R1_H3 231 s, finished 24 December, 15:28:46, sha256 00840888a90b407e
+38/107 Steps/R2_H3_R1_H4_R1_H4 219 s, finished 24 December, 15:32:30, sha256 1eff3d0752578199
+39/107 Steps/R2_H3_R1_H1_R1_H2_R1_H1 532 s, finished 24 December, 15:41:26, sha256 c3fd818f51ab2982
+40/107 Steps/R2_H3_R1_H1_R1_H2_R1_H2 609 s, finished 24 December, 15:51:39, sha256 3c7d9070dc946fd2
+41/107 Steps/R2_H3_R1_H2_R1_H1_R1_H1_R1_H1 648 s, finished 24 December, 16:02:31, sha256 4d874ffbe059a661
+42/107 Steps/R2_H3_R1_H2_R1_H1_R1_H1_R1_H2 656 s, finished 24 December, 16:13:30, sha256 764bf1a47ed93f38
+43/107 Steps/R2_H3_R1_H2_R1_H1_R1_H2_R1_H1 586 s, finished 24 December, 16:23:20, sha256 e11ba17cd6188847
+44/107 Steps/R2_H3_R1_H2_R1_H1_R1_H2_R1_H2 572 s, finished 24 December, 16:32:54, sha256 baf2ed1d76fb4b6d
+45/107 Steps/R2_H3_R1_H1_R1_H2_R1_H3 503 s, finished 24 December, 16:41:21, sha256 a532d2beea4c8aaf
+46/107 Steps/R2_H3_R1_H4_R1_H2_R1_H1_R1_H2 356 s, finished 24 December, 16:47:19, sha256 1b69baf1fc664a8c
+47/107 Steps/R2_H3_R1_H1_R1_H1 259 s, finished 24 December, 16:51:42, sha256 4dd85e3288ed3be8
+48/107 Steps/R2_H3_R1_H4_R1_H2_R1_H1_R1_H1 281 s, finished 24 December, 16:56:26, sha256 1894b6968829c25d
+49/107 Steps/R2_H3_R1_H4_R1_H1_R1_H3_R1_H2 284 s, finished 24 December, 17:01:13, sha256 68ee3dca649958ad
+50/107 Steps/R2_H3_R1_H4_R1_H2_R1_H2_R1_H1 284 s, finished 24 December, 17:06:01, sha256 2ff47c6efd0c0376
+51/107 Steps/R2_H3_R1_H4_R1_H1_R1_H3_R1_H1 313 s, finished 24 December, 17:11:17, sha256 36584eea7cf266c4
+52/107 Steps/R2_H3_R1_H4_R1_H2_R1_H2_R1_H2 278 s, finished 24 December, 17:15:59, sha256 1bb69a28b247715e
+53/107 Steps/R2_H3_R1_H4_R1_H2_R1_H3_R1_H1 283 s, finished 24 December, 17:20:44, sha256 a2627148e0da69d6
+54/107 Steps/R2_H3_R1_H4_R1_H2_R1_H3_R1_H2 264 s, finished 24 December, 17:25:12, sha256 fe4df2c7622ad3ce
+55/107 Steps/R2_H3_R1_H4_R1_H2_R1_H2_R1_H3 271 s, finished 24 December, 17:29:47, sha256 ec36e93ec853f5b0
+56/107 Steps/R2_H3_R1_H4_R1_H2_R1_H3_R1_H3 298 s, finished 24 December, 17:34:48, sha256 1d4e19e31c4bd392
+57/107 Steps/R2_H3_R1_H4_R1_H1_R1_H2_R1_H3 276 s, finished 24 December, 17:39:27, sha256 fd61e25d96dc9841
+58/107 Steps/R2_H3_R1_H2_R1_H1_R1_H4_R1_H2 524 s, finished 24 December, 17:48:15, sha256 c7550220812847c5
+59/107 Steps/R2_H3_R1_H4_R1_H2_R1_H4_R1_H1 280 s, finished 24 December, 17:52:58, sha256 2b955bec1460202a
+60/107 Steps/R2_H3_R1_H4_R1_H1_R1_H2_R1_H2 265 s, finished 24 December, 17:57:26, sha256 d9b711515f34f8d5
+61/107 Steps/R2_H3_R1_H1_R1_H3_R1_H2 498 s, finished 24 December, 18:05:47, sha256 7bb2c8401935dae5
+62/107 Steps/R2_H3_R1_H4_R1_H2_R1_H4_R1_H2 240 s, finished 24 December, 18:09:51, sha256 f456075a6de62759
+63/107 Steps/R2_H3_R1_H4_R1_H1_R1_H2_R1_H1 286 s, finished 24 December, 18:14:40, sha256 81b192f041d24755
+64/107 Steps/R2_H3_R1_H4_R1_H2_R1_H4_R1_H3 246 s, finished 24 December, 18:18:50, sha256 231df69bfc2b8842
+65/107 Steps/R2_H3_R1_H4_R1_H3_R1_H1_R1_H1 240 s, finished 24 December, 18:22:52, sha256 597e6810f224ce72
+66/107 Steps/R2_H3_R1_H4_R1_H3_R1_H1_R1_H2 248 s, finished 24 December, 18:27:04, sha256 d65708150024fc92
+67/107 Steps/R2_H3_R1_H4_R1_H3_R1_H1_R1_H3 295 s, finished 24 December, 18:32:03, sha256 f5be1f5b7234f43d
+68/107 Steps/R2_H3_R1_H4_R1_H1_R1_H1_R1_H3 325 s, finished 24 December, 18:37:31, sha256 4ba61b798ce3379c
+69/107 Steps/R2_H3_R1_H2_R1_H1_R1_H4_R1_H1 492 s, finished 24 December, 18:45:47, sha256 989937fe46a549b2
+70/107 Steps/R2_H3_R1_H4_R1_H3_R1_H2_R1_H1 271 s, finished 24 December, 18:50:21, sha256 3192a9a5bdc55d0c
+71/107 Steps/R2_H3_R1_H4_R1_H3_R1_H2_R1_H2 308 s, finished 24 December, 18:55:32, sha256 da06090a70dc4cc5
+72/107 Steps/R2_H3_R1_H4_R1_H3_R1_H2_R1_H3 283 s, finished 24 December, 19:00:19, sha256 eb7413ba2c47cee9
+73/107 Steps/R2_H3_R1_H4_R1_H3_R1_H3_R1_H1 258 s, finished 24 December, 19:04:40, sha256 274e773ea749bd37
+74/107 Steps/R2_H3_R1_H4_R1_H1_R1_H1_R1_H2 240 s, finished 24 December, 19:08:43, sha256 41e49224750ed814
+75/107 Steps/R2_H3_R1_H4_R1_H3_R1_H3_R1_H2 265 s, finished 24 December, 19:13:12, sha256 b737e1fda85646fe
+76/107 Steps/R2_H3_R1_H4_R1_H3_R1_H3_R1_H3 307 s, finished 24 December, 19:18:23, sha256 41abca3158a9e044
+77/107 Steps/R2_H3_R1_H4_R1_H1_R1_H1_R1_H1 293 s, finished 24 December, 19:23:20, sha256 496079702f307a62
+78/107 Steps/R2_H3_R1_H4_R1_H3_R1_H4 268 s, finished 24 December, 19:27:50, sha256 4063457580b83890
+79/107 Steps/R2_H3_R1_H2_R1_H2_R1_H1 868 s, finished 24 December, 19:42:22, sha256 407c3d261680d618
+80/107 Steps/R2_H3_R1_H2_R1_H2_R1_H2 698 s, finished 24 December, 19:54:02, sha256 64ceb36ee418e698
+81/107 Steps/R2_H3_R1_H4_R1_H2_R1_H1_R1_H3 350 s, finished 24 December, 19:59:56, sha256 3b4e92ecf12a27d6
+82/107 Steps/R2_H3_R1_H4_R1_H1_R1_H3_R1_H3 316 s, finished 24 December, 20:05:16, sha256 74cdcb69f045b526
+83/107 Steps/R2_H3_R1_H2_R1_H1_R1_H3_R1_H1 568 s, finished 24 December, 20:14:47, sha256 33ba217f917ced95
+84/107 Steps/R2_H3_R1_H2_R1_H1_R1_H3_R1_H2 478 s, finished 24 December, 20:22:48, sha256 0194211b3ccc88b7
+85/107 Steps/R2_H3_R1_H2_R1_H1_R1_H3_R1_H3 535 s, finished 24 December, 20:31:47, sha256 1f31b89c26d10be4
+86/107 Steps/R2_H3_R1_H2_R1_H1_R1_H3_R1_H4 904 s, finished 24 December, 20:46:55, sha256 71f515d9a6965de7
+87/107 Steps/R2_H3_R1_H1_R1_H4_R1_H3 714 s, finished 24 December, 20:58:52, sha256 b9126b3a824ca553
+88/107 Steps/R2_H3_R1_H2_R1_H4_R1_H3 496 s, finished 24 December, 21:07:12, sha256 5902adf92077d890
+89/107 Steps/R2_H3_R1_H1_R1_H2_R1_H4 617 s, finished 24 December, 21:17:32, sha256 9cf611e688771254
+90/107 Steps/R2_H3_R1_H2_R1_H4_R1_H4_R1_H1 416 s, finished 24 December, 21:24:30, sha256 f82b5952abf3a4c1
+91/107 Steps/R2_H3_R1_H2_R1_H4_R1_H4_R1_H2 596 s, finished 24 December, 21:34:30, sha256 056305597c90b0fd
+92/107 Steps/R2_H3_R1_H1_R1_H3_R1_H3 611 s, finished 24 December, 21:44:46, sha256 1e0a038a46b4778a
+93/107 Steps/R2_H3_R1_H1_R1_H4_R1_H2 449 s, finished 24 December, 21:52:19, sha256 8fb172dd4174c1bd
+94/107 Steps/R2_H3_R1_H1_R1_H4_R1_H1 468 s, finished 24 December, 22:00:11, sha256 dd3b4dbf75510b18
+95/107 Steps/R2_H3_R1_H1_R1_H3_R1_H4 437 s, finished 24 December, 22:07:31, sha256 50c93b173eb6f5d4
+96/107 Steps/R2_H3_R1_H2_R1_H3_R1_H1_R1_H1 416 s, finished 24 December, 22:14:29, sha256 9d2674365c9f62db
+97/107 Steps/R2_H3_R1_H2_R1_H3_R1_H2_R1_H1 374 s, finished 24 December, 22:20:47, sha256 fd36a75729961773
+98/107 Steps/R2_H3_R1_H2_R1_H3_R1_H1_R1_H2 397 s, finished 24 December, 22:27:27, sha256 dd77b5a9f85ec118
+99/107 Steps/R2_H3_R1_H2_R1_H3_R1_H2_R1_H2 383 s, finished 24 December, 22:33:53, sha256 9767d43b0e6442f4
+100/107 Steps/R2_H3_R1_H2_R1_H3_R1_H3_R1_H1 387 s, finished 24 December, 22:40:24, sha256 c6dc7ce9a7664a11
+101/107 Steps/R2_H3_R1_H2_R1_H3_R1_H3_R1_H2 358 s, finished 24 December, 22:46:24, sha256 5abe918bde2cdf74
+102/107 Steps/R2_H3_R1_H1_R1_H3_R1_H1 543 s, finished 24 December, 22:55:30, sha256 d1d46119e30ee9f6
+103/107 Steps/R2_H3_R1_H2_R1_H4_R1_H1 408 s, finished 24 December, 23:02:21, sha256 d1364e68d75711b2
+104/107 Steps/R2_H3_R1_H2_R1_H4_R1_H2 356 s, finished 24 December, 23:08:21, sha256 68b80702a6674038
+105/107 Steps/R2_H3_R1_H1_R1_H4_R1_H4 270 s, finished 24 December, 23:12:53, sha256 b2a73860619fc456
+106/107 System 177 s, finished 25 December, 07:06:35, sha256 c018991e9e98a343
+107/107 Circle 69 s, finished 25 December, 07:15:35, sha256 7c41a86920252047
+
+The theorem system has the type of the original statement.
+system: Classical.choice, Quot.sound, propext
+conjecture: Classical.choice, Quot.sound, propext
+regular_of_constant: Classical.choice, Quot.sound, propext
+constant_of_regular: Classical.choice, Quot.sound, propext
+all_centre_of_constant: Classical.choice, Quot.sound, propext
+Sum of all compile times: 8 h 46 min

@@ -1,0 +1,24 @@
+The Nikolov–Rafailov conjecture, a proof in Lean 4
+
+The files in lean/OMAStatements, lean/OMAReductions and lean/Steps come from
+https://github.com/lefttosolve2/open-math-agents
+at revision d1b39b16f2d492afb397865e6860fd41f756d8ab (10 December 2026).
+Left to Solve (https://lefttosolve.com)
+Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+Licensed under the Apache License, Version 2.0.
+
+The statement and the 33 reductions are unmodified copies. Each of the 71
+files in lean/Steps was changed in one way: its content was put into a
+namespace. SOURCES.md lists every file with its original pull request.
+
+The statement is credited to @MBMMurad, the reductions and proofs to @muhuuh.
+The wording of the theorem NikolovRafailov.conjecture in lean/Circle.lean
+follows the statement nikolov-rafailov-constant-powered-distance-sums by
+@cenyejinxi in the same repository.
+
+lean/System.lean, lean/Circle.lean, the documentation, the figures and the
+scripts are not part of that repository. Copyright 2026 muhuuh, licensed
+under the Apache License, Version 2.0.
+
+Mathlib and Lean are separate dependencies. The papers cited in the
+documentation remain credited to their authors.

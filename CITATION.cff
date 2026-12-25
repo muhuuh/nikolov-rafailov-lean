@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "The proof was first published on Left to Solve between 8 and 10 December 2026. This repository collects it. See HISTORY.md."
+title: "Regular polygons from constant sums of powers of distances: a proof of the Nikolov–Rafailov conjecture for every number of points"
+type: software
+authors:
+  - family-names: "Hornung"
+    given-names: "Valentin"
+    website: "https://github.com/muhuuh"
+date-released: "2026-12-25"
+version: "1.0.0"
+doi: "10.5281/zenodo.25603672"
+repository-code: "https://github.com/muhuuh/nikolov-rafailov-lean"
+license: Apache-2.0
+abstract: >-
+  A proof in Lean 4 of the conjecture of N. Nikolov and R. Rafailov from 2012.
+  If the sum of the (2n-2)-th powers of the distances to n different points of
+  the plane is constant on a circle, then the points are the corners of a
+  regular n-gon with the same centre. The proof covers every n and every circle.
+  It solves the equivalent system of equations of MathOverflow question 234062
+  for every number of unknowns. The complete proof has been public since
+  10 December 2026.
+keywords:
+  - Nikolov–Rafailov conjecture
+  - regular polygon
+  - powers of distances
+  - sums of distances
+  - Riesz potential
+  - Toeplitz matrix
+  - Lean 4
+  - formal verification

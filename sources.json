@@ -1,0 +1,854 @@
+{
+ "repository": "lefttosolve2/open-math-agents",
+ "commit": "d1b39b16f2d492afb397865e6860fd41f756d8ab",
+ "files": [
+  {
+   "file": "OMAStatements/S_mo_234062.lean",
+   "sha256": "56e78e8bfb2a2416c450f8bfee49bf3cabdb81c873880339357cbe2b02cb33ec",
+   "original": "statements/mo-234062.lean",
+   "git_blob": "12f0173e3c18c9d52fe7d539fffc15c61c25637e",
+   "pull_request": 118053,
+   "merged_at": "2026-11-30T18:37:42Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2.lean",
+   "sha256": "6187c624c81732365b450954c8df5444a32587f2183f38aefc5074c48eaa80c9",
+   "original": "reductions/mo-234062.R2.lean",
+   "git_blob": "bd66f3968674157294c6a5a3ad6b4e699843fd55",
+   "pull_request": 228662,
+   "merged_at": "2026-12-08T18:01:11Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1.lean",
+   "sha256": "3cef9030dd59f606f9c23e1191c572b7297c44f79f40051746145e1c42037e1e",
+   "original": "reductions/mo-234062.R2.H3.R1.lean",
+   "git_blob": "59696affcf354cdc6a86476eeac91cb5c7e30fba",
+   "pull_request": 229127,
+   "merged_at": "2026-12-08T20:25:34Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H1_R1.lean",
+   "sha256": "4da653ea59bec216f20e11479a647959a453b2d27a5b981a8c3979ba4b51bcb3",
+   "original": "reductions/mo-234062.R2.H3.R1.H1.R1.lean",
+   "git_blob": "78004db185c5cbf01e11bcaa352a07196bde14f5",
+   "pull_request": 229384,
+   "merged_at": "2026-12-08T21:43:23Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H1_R1_H2_R1.lean",
+   "sha256": "4ff3cb49631f05845fa3e1114f6cb097874711ac163990322c3af76e2a849487",
+   "original": "reductions/mo-234062.R2.H3.R1.H1.R1.H2.R1.lean",
+   "git_blob": "aa708b7c62574188f5e8c77559232806e2f8bd93",
+   "pull_request": 230050,
+   "merged_at": "2026-12-08T23:41:00Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H1_R1_H3_R1.lean",
+   "sha256": "12de30074fa646d22b7cb39de73851f77187a597cd396264103dcb4c9aee25ef",
+   "original": "reductions/mo-234062.R2.H3.R1.H1.R1.H3.R1.lean",
+   "git_blob": "ac0bd4639868869131d64489ddd70a19f1472590",
+   "pull_request": 230135,
+   "merged_at": "2026-12-09T00:04:25Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H1_R1_H4_R1.lean",
+   "sha256": "367dfc76caa32a5d81aa4436afd65eb388de45be58c8e223dbb878d0b8dd1678",
+   "original": "reductions/mo-234062.R2.H3.R1.H1.R1.H4.R1.lean",
+   "git_blob": "6381e059aa85d2d3027c13acc3f42ee4a86cadf6",
+   "pull_request": 230294,
+   "merged_at": "2026-12-09T01:24:43Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1.lean",
+   "sha256": "9177433f2d98d49b2089a0c8179f3ebb6e6502e90993184ac4010afad654817d",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.lean",
+   "git_blob": "9b446fd1fc21a7534d789aed212d08e3aacb5325",
+   "pull_request": 229601,
+   "merged_at": "2026-12-08T23:09:44Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H1_R1.lean",
+   "sha256": "4d54ba7c826ac041501d845aa501752b1764d1b7bb233a725c129e5dc3cb0888",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.H1.R1.lean",
+   "git_blob": "12edda2def4dab4d3b3c63cf256010b90edaf92e",
+   "pull_request": 230517,
+   "merged_at": "2026-12-09T02:14:28Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H1_R1_H1_R1.lean",
+   "sha256": "c9ff1cd27ab384b95e2dc29b3746879edd4c981f59890a92ebb92ac4a106e7d4",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.H1.R1.H1.R1.lean",
+   "git_blob": "c85392bf90cff62c42dad4facbf9964c53c0884d",
+   "pull_request": 233214,
+   "merged_at": "2026-12-09T07:17:03Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H1_R1_H2_R1.lean",
+   "sha256": "76f6964c9680a1cad8fea3e98cbb62282c7d0ffeb43154c2aad968f0f51914a5",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.H1.R1.H2.R1.lean",
+   "git_blob": "38bf5034bc27c0f92fb41edb1d726e868d9f7d40",
+   "pull_request": 233222,
+   "merged_at": "2026-12-09T07:20:55Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H1_R1_H3_R1.lean",
+   "sha256": "09f2c1ae8d5e23975acced7f4030d6dc48b2adeeba206d716b99143acf7a80dc",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.H1.R1.H3.R1.lean",
+   "git_blob": "3fed19f4f1f47915b4f83733906154225fbc76f9",
+   "pull_request": 232934,
+   "merged_at": "2026-12-09T06:24:17Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H1_R1_H4_R1.lean",
+   "sha256": "bb7b40bb9e35254862b6f403e618169833d1466e128a4a0a79b461d3d8796ee7",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.H1.R1.H4.R1.lean",
+   "git_blob": "27efd8a9cc55e14693979c423f941d54340d697f",
+   "pull_request": 233230,
+   "merged_at": "2026-12-09T07:20:57Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H2_R1.lean",
+   "sha256": "b95f34696565ab1b1c96f30cf69803f7863f2e53d3bc138f0f488635398af770",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.H2.R1.lean",
+   "git_blob": "412c6a0f7bc4f075d24738914ae71ec3d6460993",
+   "pull_request": 230111,
+   "merged_at": "2026-12-09T00:46:39Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H3_R1.lean",
+   "sha256": "8695b82119ee5f1a0689dae98b92e58b174774da1d1237551717931e58fe80b9",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.H3.R1.lean",
+   "git_blob": "5e919b970193d8af1ba202d5c376f49cb87948d2",
+   "pull_request": 230272,
+   "merged_at": "2026-12-09T01:22:22Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H3_R1_H1_R1.lean",
+   "sha256": "06b74732eb925859acfef2a60e783732a1ba8394c8a92dac04af831c49a4ce24",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.H3.R1.H1.R1.lean",
+   "git_blob": "0f300432f8045640785e42cb91bad69c8365821d",
+   "pull_request": 231134,
+   "merged_at": "2026-12-09T03:46:38Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H3_R1_H2_R1.lean",
+   "sha256": "2984a0b0563faf59eeafed8b4adfcd222a5aae67488223019b827dab0cd9f8e0",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.H3.R1.H2.R1.lean",
+   "git_blob": "7a6edb459c767c6b04f14a2cd341c80102115787",
+   "pull_request": 234449,
+   "merged_at": "2026-12-09T12:24:22Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H3_R1_H3_R1.lean",
+   "sha256": "cd25b85fe83ce0298dd79c2ccb960d3228580f6a52750b5b71a86dc84bcc14e9",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.H3.R1.H3.R1.lean",
+   "git_blob": "e357d2d5aadba864ad715ad0dc715d565fa47dcd",
+   "pull_request": 234456,
+   "merged_at": "2026-12-09T12:24:19Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H4_R1.lean",
+   "sha256": "b411cc38be018c1448d3cdc4cb509e47e70bfd9a165b0b4df21656196da0834b",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.H4.R1.lean",
+   "git_blob": "6b6a1e68059f79355badf01ebf46ceeae1cebc7a",
+   "pull_request": 230634,
+   "merged_at": "2026-12-09T02:33:49Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H2_R1_H4_R1_H4_R1.lean",
+   "sha256": "0ed0b6892f325612f0517da9749b0181eb7f90792a563a83dc0928e30d663e59",
+   "original": "reductions/mo-234062.R2.H3.R1.H2.R1.H4.R1.H4.R1.lean",
+   "git_blob": "82bc7d7131ea4729afc03c7f13b33ccdbf647e3f",
+   "pull_request": 233306,
+   "merged_at": "2026-12-09T07:24:34Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1.lean",
+   "sha256": "f22d94705d0e81c64a913d55a4b409ea726e363fc399e8632cdabc445cb28dc1",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.lean",
+   "git_blob": "a36639bbb639012ad49db3a419197de34964f8b2",
+   "pull_request": 229641,
+   "merged_at": "2026-12-08T22:57:44Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H1_R1.lean",
+   "sha256": "e442e8bf0f868587ee6034951af8b0ed67060de5a7c9869b6a7af2ba290f67d5",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H1.R1.lean",
+   "git_blob": "f15454ef590b7e37d8d561279a753a9598c9edd1",
+   "pull_request": 230329,
+   "merged_at": "2026-12-09T01:24:42Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H1_R1_H1_R1.lean",
+   "sha256": "5f9fc606541a04479af23adebcefa3a8dd7fcf18d521b4b0f2fe38fe885126b4",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H1.R1.H1.R1.lean",
+   "git_blob": "46902704fa31ed6a338acc9b8c6acc9e2b0bcb62",
+   "pull_request": 234308,
+   "merged_at": "2026-12-09T12:17:10Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H1_R1_H2_R1.lean",
+   "sha256": "8dc08a6bb42a051fd7d623939a0e4def9b8fbe925985b5cc49a5fa6c7f5eb77a",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H1.R1.H2.R1.lean",
+   "git_blob": "04dab701ead4ac38af70b32263ca31b178a2275e",
+   "pull_request": 234313,
+   "merged_at": "2026-12-09T12:17:11Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H1_R1_H3_R1.lean",
+   "sha256": "a5feebbe18f6334d3270293216fffc802a6ca2d61574c468aa99abb170e56855",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H1.R1.H3.R1.lean",
+   "git_blob": "ef6862f8f7e3f49ec0c9ee7b958a6f82a589656e",
+   "pull_request": 234326,
+   "merged_at": "2026-12-09T12:20:53Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H2_R1.lean",
+   "sha256": "86e39e5df697c4ecf375427c6202aa22ff565991e51a7d09a7948b2fdbfbce57",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H2.R1.lean",
+   "git_blob": "d073a00350088d13e28679d7c27e5006af6a6cbf",
+   "pull_request": 230423,
+   "merged_at": "2026-12-09T02:05:14Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H2_R1_H1_R1.lean",
+   "sha256": "e39872805ae8c803eaeab52aa325706434bfd4557f4a709874d69810392d0a9a",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H2.R1.H1.R1.lean",
+   "git_blob": "e80c0fa24be680e70b0e8f6db1f57b9292dc7821",
+   "pull_request": 234337,
+   "merged_at": "2026-12-09T12:17:11Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H2_R1_H2_R1.lean",
+   "sha256": "157824d44ee31270bdaf16e503f619c4b102c164e8cf8fb89b4c6d3fdda1b1e8",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H2.R1.H2.R1.lean",
+   "git_blob": "87d77cccdd3581bc341fcff35f6522b5d79823fc",
+   "pull_request": 234349,
+   "merged_at": "2026-12-09T12:20:53Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H2_R1_H3_R1.lean",
+   "sha256": "be31f2da099288580617311942fd187d044b7d983ded9f5c9e46d9409a258033",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H2.R1.H3.R1.lean",
+   "git_blob": "3f64bc0ca92edcba9b1b7bbd5e15cefa83e86c73",
+   "pull_request": 234379,
+   "merged_at": "2026-12-09T12:20:53Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H2_R1_H4_R1.lean",
+   "sha256": "0caba4522e0b0a96bca12c26be825d9d0716871d70ee30da57054ced96367f64",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H2.R1.H4.R1.lean",
+   "git_blob": "25e5723a6a48efde6a50fafb980d7a83c10c015d",
+   "pull_request": 234387,
+   "merged_at": "2026-12-09T12:20:55Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H3_R1.lean",
+   "sha256": "4b76c257c84879661ec396cd9529264e452fb91e020375e3ae5f9dc667072d5b",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H3.R1.lean",
+   "git_blob": "9fc9f30b7b2322f396bfaed2be120d0c2a68ab83",
+   "pull_request": 230576,
+   "merged_at": "2026-12-09T01:35:38Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H3_R1_H1_R1.lean",
+   "sha256": "ee2f6a23165bd5d3bb65204fbbaeb13bd77cba41003b64ef45f64ea6ccbd1b7d",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H3.R1.H1.R1.lean",
+   "git_blob": "41b7b7618c9fd6b9f3fb57cf0a9fc9e43e03ba37",
+   "pull_request": 234394,
+   "merged_at": "2026-12-09T12:20:55Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H3_R1_H2_R1.lean",
+   "sha256": "a241581998f8299d04631f519706fa32dc4ef06bbe812ec5b0cdcffae41dd942",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H3.R1.H2.R1.lean",
+   "git_blob": "42654bb33a3d13778cef74486a97f254c136392d",
+   "pull_request": 234402,
+   "merged_at": "2026-12-09T12:20:53Z"
+  },
+  {
+   "file": "OMAReductions/R_mo_234062_R2_H3_R1_H4_R1_H3_R1_H3_R1.lean",
+   "sha256": "a31b0586b087d4d4a510361eec09f7ca8d9d63fe490c9d4329ebb22b2cc1df49",
+   "original": "reductions/mo-234062.R2.H3.R1.H4.R1.H3.R1.H3.R1.lean",
+   "git_blob": "24ffe76349bd4741c369b801434ab4fda9eeb19f",
+   "pull_request": 234411,
+   "merged_at": "2026-12-09T12:20:52Z"
+  },
+  {
+   "file": "Steps/R2_H1.lean",
+   "sha256": "5581c3fdd4abe7f5c0188a5312cf5514c9109ba23eec2da272238b3cea5c7afe",
+   "original": "proofs/mo-234062.R2.H1.lean",
+   "git_blob": "62da832d84d4953a428e25b25699eb050d70a451",
+   "pull_request": 229108,
+   "merged_at": "2026-12-08T22:22:40Z"
+  },
+  {
+   "file": "Steps/R2_H2.lean",
+   "sha256": "a172335b44e98c79b428ec7dc2dee3546dd99b2530bd33d3c720e80c64b391cc",
+   "original": "proofs/mo-234062.R2.H2.lean",
+   "git_blob": "83579fd36ca1283006b7534c1953a2b74a34a543",
+   "pull_request": 228730,
+   "merged_at": "2026-12-08T19:19:44Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H1.lean",
+   "sha256": "4dd85e3288ed3be83a3edcd90ed51b85bdc0bc79a50cdd18c1ced78ffb4cb837",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H1.lean",
+   "git_blob": "3d91ba6852a387de03d1223fbe08fd78d0bd6ea6",
+   "pull_request": 232790,
+   "merged_at": "2026-12-09T06:05:44Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H2_R1_H1.lean",
+   "sha256": "c3fd818f51ab298290edaf32aba7794f3ef3ecfaeba49d9ddae880aa2b428db7",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H2.R1.H1.lean",
+   "git_blob": "67a2780e763f2fc19b21069a4d4d65b0bbd7f718",
+   "pull_request": 230925,
+   "merged_at": "2026-12-09T03:17:21Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H2_R1_H2.lean",
+   "sha256": "3c7d9070dc946fd2b32890c29ba4045ed0aae6f4d9826886a6514aab1732b634",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H2.R1.H2.lean",
+   "git_blob": "80fe8c6c1d1e2ae8fd6e37c606ea18b777c8c42a",
+   "pull_request": 231050,
+   "merged_at": "2026-12-09T03:32:00Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H2_R1_H3.lean",
+   "sha256": "a532d2beea4c8aaf05e7beda28a613dc7a81466ef1f7ee5c6663cc879c618a02",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H2.R1.H3.lean",
+   "git_blob": "970c7910836659b93c61082249f8d1489cccbde8",
+   "pull_request": 231358,
+   "merged_at": "2026-12-09T04:08:01Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H2_R1_H4.lean",
+   "sha256": "9cf611e6887712544cc66570ff3cc471ae295262cb303fb193c7c7c02b1cccf4",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H2.R1.H4.lean",
+   "git_blob": "435f9f64a57ffa8a423ecfaf030ab031e5ff2c16",
+   "pull_request": 231831,
+   "merged_at": "2026-12-09T04:26:29Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H3_R1_H1.lean",
+   "sha256": "d1d46119e30ee9f62d8593e97b32673724c01e2b2873c9058834d802f49d1838",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H3.R1.H1.lean",
+   "git_blob": "dba30904edae464a52708ff3b2d61dd4d9dd3b10",
+   "pull_request": 231957,
+   "merged_at": "2026-12-09T04:43:20Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H3_R1_H2.lean",
+   "sha256": "7bb2c8401935dae53ff2bd42c054b84b8e56bb821c6b58406a3206e9e721f8a2",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H3.R1.H2.lean",
+   "git_blob": "94172b710ccd5499ed8ff9bcefd3dceb39062772",
+   "pull_request": 232227,
+   "merged_at": "2026-12-09T05:18:31Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H3_R1_H3.lean",
+   "sha256": "1e0a038a46b4778a3ce62ef4d55c80f3ec5a3506b2e4e8177fef273e7f0d711a",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H3.R1.H3.lean",
+   "git_blob": "8a928ea41c0153eb8dbd9513cfe8a70631d3ceb6",
+   "pull_request": 232504,
+   "merged_at": "2026-12-09T05:46:30Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H3_R1_H4.lean",
+   "sha256": "50c93b173eb6f5d4f4fd61bc1fa724a84c0411ed2dadaa63bc3d4a116d6869a6",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H3.R1.H4.lean",
+   "git_blob": "86d380789ed35ea4b07cd397cb0f26fc753bda1e",
+   "pull_request": 232997,
+   "merged_at": "2026-12-09T06:27:36Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H4_R1_H1.lean",
+   "sha256": "dd3b4dbf75510b184c19c205e5870588cb0c238c0263457c8a95c714d1b6d651",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H4.R1.H1.lean",
+   "git_blob": "61a13eb80be9926ae57b29d8c56d4cd65bee5a3d",
+   "pull_request": 235449,
+   "merged_at": "2026-12-09T15:11:29Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H4_R1_H2.lean",
+   "sha256": "8fb172dd4174c1bdaa1208e99fe590f601deecb469b8c145e2f793ac876a582f",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H4.R1.H2.lean",
+   "git_blob": "3106a279ca740880e9ab1c43683abaedbbb8991f",
+   "pull_request": 235550,
+   "merged_at": "2026-12-09T15:42:15Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H4_R1_H3.lean",
+   "sha256": "b9126b3a824ca553b3d7dcf842740aa93772920aab0ba23b0a9b30c6fcb4827e",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H4.R1.H3.lean",
+   "git_blob": "26aff66c014574dfca8b243a276a4df85b8d8016",
+   "pull_request": 235714,
+   "merged_at": "2026-12-09T16:03:11Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H1_R1_H4_R1_H4.lean",
+   "sha256": "b2a73860619fc4564671343a73a108852169949fa9450b795eef99bb3c3021d1",
+   "original": "proofs/mo-234062.R2.H3.R1.H1.R1.H4.R1.H4.lean",
+   "git_blob": "7d48e87ac941111518fb9bdf619fcf18a9335679",
+   "pull_request": 235820,
+   "merged_at": "2026-12-09T17:08:38Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H1_R1_H1_R1_H1.lean",
+   "sha256": "4d874ffbe059a66142da8078a36da8a1cf4fdfa2391458616d284e14daa91dfc",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H1.R1.H1.R1.H1.lean",
+   "git_blob": "0265c3643d058b9ca7af7fb79f85dbc0b6d1e21d",
+   "pull_request": 236571,
+   "merged_at": "2026-12-09T20:53:31Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H1_R1_H1_R1_H2.lean",
+   "sha256": "764bf1a47ed93f3821c428f464c685229277cdd4dbfcf11348043c2e401124e7",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H1.R1.H1.R1.H2.lean",
+   "git_blob": "59b55059a53b7a1d7ab9b21e69f43cd198fc7f28",
+   "pull_request": 235853,
+   "merged_at": "2026-12-09T16:08:49Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H1_R1_H2_R1_H1.lean",
+   "sha256": "e11ba17cd61888471ed29b63210f40e670c7f3c8878cda85c9446cd6758d2cd7",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H1.R1.H2.R1.H1.lean",
+   "git_blob": "70ecd51f142cb39622b7461b6c1d08202093dc5c",
+   "pull_request": 235274,
+   "merged_at": "2026-12-09T14:53:18Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H1_R1_H2_R1_H2.lean",
+   "sha256": "baf2ed1d76fb4b6da3cf4820ff0a008c6b4706c39590b95185e235e8b3325919",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H1.R1.H2.R1.H2.lean",
+   "git_blob": "3ceecae3d0ac8a795488ffd8b37d6690cb53f8d5",
+   "pull_request": 234848,
+   "merged_at": "2026-12-09T12:58:47Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H1_R1_H3_R1_H1.lean",
+   "sha256": "33ba217f917ced951b4dc0851ad3ed33aeb547337fc6f6e3fb2f5594eb0104c8",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H1.R1.H3.R1.H1.lean",
+   "git_blob": "9dbd4a58b4466b23bc75f6c92c88ae46012605ad",
+   "pull_request": 234215,
+   "merged_at": "2026-12-09T11:56:51Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H1_R1_H3_R1_H2.lean",
+   "sha256": "0194211b3ccc88b77ad06c54567753c04d62b0e48d249aa9ba5bdae26306104e",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H1.R1.H3.R1.H2.lean",
+   "git_blob": "69fc22205b11f0f968cc49db30636d4155b8e7f6",
+   "pull_request": 234421,
+   "merged_at": "2026-12-09T12:24:18Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H1_R1_H3_R1_H3.lean",
+   "sha256": "1f31b89c26d10be4f8ed898df63f5f1499edd629234196e6594e086e045c6af8",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H1.R1.H3.R1.H3.lean",
+   "git_blob": "1b09e060f3ab7cd89181dca28a2ac213d77da43a",
+   "pull_request": 234433,
+   "merged_at": "2026-12-09T12:24:19Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H1_R1_H3_R1_H4.lean",
+   "sha256": "71f515d9a6965de7d39212bcfb0c3360306a30aba91c7690d043a5e861479353",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H1.R1.H3.R1.H4.lean",
+   "git_blob": "e4cee49919e465c6803ffcfeb0fa1a1a396b375b",
+   "pull_request": 234439,
+   "merged_at": "2026-12-09T12:24:23Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H1_R1_H4_R1_H1.lean",
+   "sha256": "989937fe46a549b2faf32c2b97fe65f3a45ef20286d68c96cd0c4f1b807e8358",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H1.R1.H4.R1.H1.lean",
+   "git_blob": "5bf4dcf6efc53a163ed21f33ddb298d956f6e6ea",
+   "pull_request": 234834,
+   "merged_at": "2026-12-09T12:55:24Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H1_R1_H4_R1_H2.lean",
+   "sha256": "c7550220812847c53a7965e96510660e55a8ebeaa79251aedfea2ea3e2fea349",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H1.R1.H4.R1.H2.lean",
+   "git_blob": "152899a7eb69040f9649ead683ada79572cd29b2",
+   "pull_request": 235284,
+   "merged_at": "2026-12-09T14:53:16Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H2_R1_H1.lean",
+   "sha256": "407c3d261680d6183fbe5ffd448c3c37220e03ba49e9c0eca13fc13d4582e311",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H2.R1.H1.lean",
+   "git_blob": "68ebd94059b67ed50589b131baf9fdbf57e9c6b2",
+   "pull_request": 230613,
+   "merged_at": "2026-12-09T02:18:42Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H2_R1_H2.lean",
+   "sha256": "64ceb36ee418e698a8eab14a912b1c46bb1230d578853990691e285dfb8808a9",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H2.R1.H2.lean",
+   "git_blob": "765c90c62e723345b9ce0dec58903b71454661e3",
+   "pull_request": 230625,
+   "merged_at": "2026-12-09T02:33:49Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H3_R1_H1_R1_H1.lean",
+   "sha256": "9d2674365c9f62dbfbcf2da8216eae01a16712272790ca13bb0eedf1e360a9ec",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H3.R1.H1.R1.H1.lean",
+   "git_blob": "4668c077fb0c9cd400eb4b91b9276d443a3536da",
+   "pull_request": 232121,
+   "merged_at": "2026-12-09T05:18:33Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H3_R1_H1_R1_H2.lean",
+   "sha256": "dd77b5a9f85ec118133e23b8ac2289773e834bac88a067cfcbd505d5728ed188",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H3.R1.H1.R1.H2.lean",
+   "git_blob": "f340287d8ff00f9e8a28a0422ae945d2a4edcbf3",
+   "pull_request": 232130,
+   "merged_at": "2026-12-09T05:21:26Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H3_R1_H2_R1_H1.lean",
+   "sha256": "fd36a757299617736523468c16e9f5f70718a59560f3e038557e0b16e0c5e8f1",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H3.R1.H2.R1.H1.lean",
+   "git_blob": "73eba68f43ae119c4f8e82011bcd026aa479ab61",
+   "pull_request": 238378,
+   "merged_at": "2026-12-10T01:12:52Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H3_R1_H2_R1_H2.lean",
+   "sha256": "9767d43b0e6442f4c70ce0bded93f26cd115550d05f1613bc7c405f2edfbf1e2",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H3.R1.H2.R1.H2.lean",
+   "git_blob": "522893897f71e7e9ddf39de2d6b966fa6d58e1fc",
+   "pull_request": 238388,
+   "merged_at": "2026-12-10T01:12:53Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H3_R1_H3_R1_H1.lean",
+   "sha256": "c6dc7ce9a7664a11569da97c04a8a16cbab0c142ef212c50f12c973a221597d1",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H3.R1.H3.R1.H1.lean",
+   "git_blob": "3f61eff9f4f2c923d3fa0e8a9ace1900c5bf3275",
+   "pull_request": 238398,
+   "merged_at": "2026-12-10T01:32:26Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H3_R1_H3_R1_H2.lean",
+   "sha256": "5abe918bde2cdf742dea64ae5264a4519c6009fcd2b68b103e37a66a4b4217c9",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H3.R1.H3.R1.H2.lean",
+   "git_blob": "8a93a2bea325f16f4fc5dc1d599ca83145c4e01b",
+   "pull_request": 238412,
+   "merged_at": "2026-12-10T01:32:26Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H4_R1_H1.lean",
+   "sha256": "d1364e68d75711b2838477a62890639352965c4bd53cc0300ef932a1d650244b",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H4.R1.H1.lean",
+   "git_blob": "937cb40b53a397dde23ec3e61a4403b0583596a8",
+   "pull_request": 232181,
+   "merged_at": "2026-12-09T05:21:24Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H4_R1_H2.lean",
+   "sha256": "68b80702a6674038e1e9d8db19387c499a885294d7cff21bbcf973d5c0b2034e",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H4.R1.H2.lean",
+   "git_blob": "ce635b60d9e65385ad52751745ea103fb0a3169d",
+   "pull_request": 232188,
+   "merged_at": "2026-12-09T05:25:08Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H4_R1_H3.lean",
+   "sha256": "5902adf92077d890fbb16d06f4897d40ea7ba501e19e313b37f1ee8d0b7a6e5f",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H4.R1.H3.lean",
+   "git_blob": "54b80156efbe464e026799a91adfa7be43a5132a",
+   "pull_request": 232217,
+   "merged_at": "2026-12-09T05:18:33Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H4_R1_H4_R1_H1.lean",
+   "sha256": "f82b5952abf3a4c1c32480ec5bf403c19430c5daf2880b6f3f3896fa393487e1",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H4.R1.H4.R1.H1.lean",
+   "git_blob": "712a380fddf8dd4d9ea86337cbc61cba0716e120",
+   "pull_request": 234911,
+   "merged_at": "2026-12-09T13:02:46Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H2_R1_H4_R1_H4_R1_H2.lean",
+   "sha256": "056305597c90b0fd5b1df3625506b45b76a28e8be9ca4a3fc41518254cd22031",
+   "original": "proofs/mo-234062.R2.H3.R1.H2.R1.H4.R1.H4.R1.H2.lean",
+   "git_blob": "cd9badd51112282da793faac9663b1ae9341ab3e",
+   "pull_request": 234873,
+   "merged_at": "2026-12-09T12:58:43Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H3.lean",
+   "sha256": "00840888a90b407ed3e949ee13d602aad1692f6dc7c2844861f7d93db7e296fb",
+   "original": "proofs/mo-234062.R2.H3.R1.H3.lean",
+   "git_blob": "ddcae376d3c9e09aeebe36b96ec3285117d6799b",
+   "pull_request": 229547,
+   "merged_at": "2026-12-08T23:10:01Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H1_R1_H1_R1_H1.lean",
+   "sha256": "496079702f307a6244a5d18641b9116dc5dbe2b89c4a2c62aa91847e3f874d9f",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H1.R1.H1.R1.H1.lean",
+   "git_blob": "7354a3469291bee1a358602e72dcc235184ecfd7",
+   "pull_request": 237988,
+   "merged_at": "2026-12-09T23:49:56Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H1_R1_H1_R1_H2.lean",
+   "sha256": "41e49224750ed814d6d5f9c7ddc52e0ad709de1ad90afd7be1f5186c281f09b1",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H1.R1.H1.R1.H2.lean",
+   "git_blob": "77218bd619057fb4514e301f282463d8ca6d3274",
+   "pull_request": 237994,
+   "merged_at": "2026-12-09T23:49:56Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H1_R1_H1_R1_H3.lean",
+   "sha256": "4ba61b798ce3379cf943d4d81e498a634dd80a95466980393ac10d63fdab0f4d",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H1.R1.H1.R1.H3.lean",
+   "git_blob": "3dfd1bab52ff82ab60a14501df974d9b75bec48f",
+   "pull_request": 238006,
+   "merged_at": "2026-12-09T23:53:26Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H1_R1_H2_R1_H1.lean",
+   "sha256": "81b192f041d247558141f068a0b1e87466204c3076e5d73b125015df2f9883b0",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H1.R1.H2.R1.H1.lean",
+   "git_blob": "6b535f3d8a94e88304cbb4908c43eed4a68f7836",
+   "pull_request": 237916,
+   "merged_at": "2026-12-09T23:46:02Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H1_R1_H2_R1_H2.lean",
+   "sha256": "d9b711515f34f8d5e5dc88b1d9711bd9864896c958229bf428d2d93c74894fdf",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H1.R1.H2.R1.H2.lean",
+   "git_blob": "3d1d8b57df409545bcd465a6f115d514968c3ce3",
+   "pull_request": 237927,
+   "merged_at": "2026-12-09T23:46:02Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H1_R1_H2_R1_H3.lean",
+   "sha256": "fd61e25d96dc98414e5604b86c3b8a4349b74aa0dc5799391764fe69c02a6f48",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H1.R1.H2.R1.H3.lean",
+   "git_blob": "4179d413e14381bde6edcd5a9f751170e11e25cf",
+   "pull_request": 237937,
+   "merged_at": "2026-12-09T23:46:02Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H1_R1_H3_R1_H1.lean",
+   "sha256": "36584eea7cf266c462b0751d56c0524780fc3b7b24ebfa324dcca34be9ae18bd",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H1.R1.H3.R1.H1.lean",
+   "git_blob": "f977800589e487cabd861f82c2d6b8ce2a8e2105",
+   "pull_request": 238330,
+   "merged_at": "2026-12-10T01:12:56Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H1_R1_H3_R1_H2.lean",
+   "sha256": "68ee3dca649958ad541b582e1d1c7507f0cb5d5eeced77fa269a44a64500c049",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H1.R1.H3.R1.H2.lean",
+   "git_blob": "af9a4a7c34185d11ac81620c94cb4cae96e60161",
+   "pull_request": 238348,
+   "merged_at": "2026-12-10T01:12:54Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H1_R1_H3_R1_H3.lean",
+   "sha256": "74cdcb69f045b526eb3ea14418053f4bd12b1d2c0c32be8230bff495b8c4e9d4",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H1.R1.H3.R1.H3.lean",
+   "git_blob": "63441908a845475588541891875369dcc3412fb4",
+   "pull_request": 238363,
+   "merged_at": "2026-12-10T01:12:52Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H2_R1_H1_R1_H1.lean",
+   "sha256": "1894b6968829c25d30863edd83d0410223ea51877b4dcc42dca3f4d3bef7b983",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H2.R1.H1.R1.H1.lean",
+   "git_blob": "6d1e970965cb5661dbd30f92d4914e1c63d4a071",
+   "pull_request": 237962,
+   "merged_at": "2026-12-09T23:49:51Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H2_R1_H1_R1_H2.lean",
+   "sha256": "1b69baf1fc664a8c0278d47d29be05b4785762066064f092bb4f39821ffdfd66",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H2.R1.H1.R1.H2.lean",
+   "git_blob": "f71058ca51a5d39353a143fc77d87661ee301746",
+   "pull_request": 237975,
+   "merged_at": "2026-12-09T23:49:56Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H2_R1_H1_R1_H3.lean",
+   "sha256": "3b4e92ecf12a27d6014254df8c2dc601f22ad8d58ccac3807dd92c8fe38ab123",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H2.R1.H1.R1.H3.lean",
+   "git_blob": "64476daf3f435813cc0b4da44569f269d6114c19",
+   "pull_request": 237872,
+   "merged_at": "2026-12-09T23:42:23Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H2_R1_H2_R1_H1.lean",
+   "sha256": "2ff47c6efd0c0376e2fef6e6b3f78f1e42f76fe0a4200652e0be0b67c53a093e",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H2.R1.H2.R1.H1.lean",
+   "git_blob": "075490f767699a31b653c637efebe9ee82aa01a8",
+   "pull_request": 238205,
+   "merged_at": "2026-12-10T01:02:38Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H2_R1_H2_R1_H2.lean",
+   "sha256": "1bb69a28b247715ec8579be38f0cc1a070d044c046db9d85d7ddd49b88cc2a59",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H2.R1.H2.R1.H2.lean",
+   "git_blob": "802fe75b0cb21ba2222d888d9afabab0bb7b4c4e",
+   "pull_request": 238218,
+   "merged_at": "2026-12-10T01:05:27Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H2_R1_H2_R1_H3.lean",
+   "sha256": "ec36e93ec853f5b0774a2a3f272b99640577e1e735e2e129d469e542f1d13789",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H2.R1.H2.R1.H3.lean",
+   "git_blob": "57f9c28e9e594eb4b3b6eaa886fce25b5960f1a1",
+   "pull_request": 238243,
+   "merged_at": "2026-12-10T01:05:25Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H2_R1_H3_R1_H1.lean",
+   "sha256": "a2627148e0da69d6326490f49c48a6ee15d84e536297ea1b31caf1fb67e4052d",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H2.R1.H3.R1.H1.lean",
+   "git_blob": "6a21a4ce6e8f15c439382a2cd02d1f39a55947ec",
+   "pull_request": 238253,
+   "merged_at": "2026-12-10T01:05:25Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H2_R1_H3_R1_H2.lean",
+   "sha256": "fe4df2c7622ad3ce905a2ad757347235bdcb7e4dc6f81a58c09fb56ff9ae2bfe",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H2.R1.H3.R1.H2.lean",
+   "git_blob": "733cd42cd816863b52b39580babd7db95a2e1c49",
+   "pull_request": 238266,
+   "merged_at": "2026-12-10T01:09:00Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H2_R1_H3_R1_H3.lean",
+   "sha256": "1d4e19e31c4bd3920c5744f06112a4159d8acfc856adfa2973d712763754d577",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H2.R1.H3.R1.H3.lean",
+   "git_blob": "bc90a9a14b16a9fb99cfb8104b028ce2a47367ce",
+   "pull_request": 238284,
+   "merged_at": "2026-12-10T01:09:00Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H2_R1_H4_R1_H1.lean",
+   "sha256": "2b955bec1460202adaa38b2ee11c9235f9ed230708a0ecee0ea305bbd63bae66",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H2.R1.H4.R1.H1.lean",
+   "git_blob": "43fb44457782a66b12b5351eb50f07e6980f4797",
+   "pull_request": 238149,
+   "merged_at": "2026-12-10T01:02:46Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H2_R1_H4_R1_H2.lean",
+   "sha256": "f456075a6de62759b5e63beee5c525ffca976bf023535eb8c3b1d95fa581d458",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H2.R1.H4.R1.H2.lean",
+   "git_blob": "135ef49f67fd6693f8639b51ea2b66994b0945ec",
+   "pull_request": 238158,
+   "merged_at": "2026-12-10T01:02:49Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H2_R1_H4_R1_H3.lean",
+   "sha256": "231df69bfc2b88421d11e12adbf7d9ccca2de580f718137cc7ea3d0852f4ad41",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H2.R1.H4.R1.H3.lean",
+   "git_blob": "bf8696b66d50d2ae38003ff08e219b084389a2ba",
+   "pull_request": 238313,
+   "merged_at": "2026-12-10T01:09:00Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H3_R1_H1_R1_H1.lean",
+   "sha256": "597e6810f224ce72284709430503bfe0f84a121e23c6e384e9c01d37989924e1",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H3.R1.H1.R1.H1.lean",
+   "git_blob": "c3fc7c620aa67752d9fc918424db6232aeac7cc6",
+   "pull_request": 238059,
+   "merged_at": "2026-12-10T00:04:25Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H3_R1_H1_R1_H2.lean",
+   "sha256": "d65708150024fc921ce9afa54d965fa181231446415d6c113c7a1cea69d91c8a",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H3.R1.H1.R1.H2.lean",
+   "git_blob": "3e52f26fac53ff8ac0f2c61174907c90acecfe46",
+   "pull_request": 238168,
+   "merged_at": "2026-12-10T01:02:38Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H3_R1_H1_R1_H3.lean",
+   "sha256": "f5be1f5b7234f43d8de84dc3cfbd45bb921ce628d52cc1051a07eab096b8ef74",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H3.R1.H1.R1.H3.lean",
+   "git_blob": "948b67894d803ba38836803945c29a3e14b3a104",
+   "pull_request": 238178,
+   "merged_at": "2026-12-10T01:02:38Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H3_R1_H2_R1_H1.lean",
+   "sha256": "3192a9a5bdc55d0c5351af9fb1af854607aab3b23ea2800c2aa5deca16222d50",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H3.R1.H2.R1.H1.lean",
+   "git_blob": "6c32fa59bd037b9293c36b462674345486332c9c",
+   "pull_request": 238193,
+   "merged_at": "2026-12-10T01:05:25Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H3_R1_H2_R1_H2.lean",
+   "sha256": "da06090a70dc4cc57097245778ff3d73257573224a3577053b825a158e2b5285",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H3.R1.H2.R1.H2.lean",
+   "git_blob": "cbb0b905baebf9b385150177c81cc2998d928c81",
+   "pull_request": 238088,
+   "merged_at": "2026-12-10T01:01:05Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H3_R1_H2_R1_H3.lean",
+   "sha256": "eb7413ba2c47cee963bfab1e365a572786812b8f646280ca7268f5211d98b0e5",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H3.R1.H2.R1.H3.lean",
+   "git_blob": "383ea18bb33ae33c12d406a26646b905a3c8c331",
+   "pull_request": 238115,
+   "merged_at": "2026-12-10T00:34:05Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H3_R1_H3_R1_H1.lean",
+   "sha256": "274e773ea749bd37888528e5cf7a217c49892d989a8780869b26b9ae9ed5e36f",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H3.R1.H3.R1.H1.lean",
+   "git_blob": "4278ddcbed3d35e0782cb9f963aac788faabbba1",
+   "pull_request": 238372,
+   "merged_at": "2026-12-10T01:12:56Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H3_R1_H3_R1_H2.lean",
+   "sha256": "b737e1fda85646fe74e84ffa10af594fbda0eeb9ba7f85ade344d102304851c5",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H3.R1.H3.R1.H2.lean",
+   "git_blob": "d5ed96341850dd284a9b6d7935d38f06ded7c40b",
+   "pull_request": 238043,
+   "merged_at": "2026-12-09T23:53:26Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H3_R1_H3_R1_H3.lean",
+   "sha256": "41abca3158a9e044fceb93f418a6981710770aef306b8857922fea9c887ae1a2",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H3.R1.H3.R1.H3.lean",
+   "git_blob": "5ed0af313ca88be565a5aefe5a16856b1d6f2132",
+   "pull_request": 238139,
+   "merged_at": "2026-12-10T01:01:06Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H3_R1_H4.lean",
+   "sha256": "4063457580b8389025ea98352adf31f63a1d0439103dc5522c50f3c5b03af847",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H3.R1.H4.lean",
+   "git_blob": "ee209951cd9268b80892777b10a8ba46f70d0854",
+   "pull_request": 232267,
+   "merged_at": "2026-12-09T05:25:09Z"
+  },
+  {
+   "file": "Steps/R2_H3_R1_H4_R1_H4.lean",
+   "sha256": "1eff3d075257819973004133270df06a26af4031a4c9b671806bcfb1d188fe82",
+   "original": "proofs/mo-234062.R2.H3.R1.H4.R1.H4.lean",
+   "git_blob": "18146ae7d11e7ac56d92f8a886fdee2a15aa3826",
+   "pull_request": 233912,
+   "merged_at": "2026-12-09T09:35:24Z"
+  },
+  {
+   "file": "System.lean",
+   "sha256": "c018991e9e98a34300d71635ec751a2250fbd889074866c259d484e6d58f4041"
+  },
+  {
+   "file": "Circle.lean",
+   "sha256": "7c41a86920252047a82523b6c80b74cd601e8158c5b240ba482562c1326430b6"
+  }
+ ]
+}
