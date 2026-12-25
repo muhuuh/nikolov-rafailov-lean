@@ -6,7 +6,7 @@ authors:
   - family-names: "Hornung"
     given-names: "Valentin"
     website: "https://github.com/muhuuh"
-date-released: "2026-12-25"
+date-released: "2026-12-10"
 version: "1.0.0"
 doi: "10.5281/zenodo.25603672"
 repository-code: "https://github.com/muhuuh/nikolov-rafailov-lean"
