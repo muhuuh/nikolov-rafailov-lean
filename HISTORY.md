@@ -27,7 +27,7 @@ All times are UTC.
 
 **The conjecture and the system of equations, for every number of points.** The first complete proof that we know of, public since 10 December 2026. We searched GitHub, arXiv, Zenodo, Palomar, OpenAlex and the web on 24 December 2026. We have not searched MathSciNet, Google Scholar, or Chinese and Russian sources, and no specialist has reviewed the priority claim.
 
-**Not new: fewer points.** The statement that fewer points can never give a constant sum follows from the theorem in a few lines. T. Khandhawit asked it on [10 December 2026](https://arxiv.org/abs/2612.17520) (Conjecture 4.3), and AFTD published it first, in [Lean, on 15 December](https://github.com/rainwangphy/aftd-platform/blob/2f4c161e0b1084174852b7286c6a0499869414f6/lean/AFTD/Kb/Tcs/ConstantDistancePotentialPlanarRigidity.lean). Our Lean version is from 24 December.
+**Fewer points.** That fewer points can never give a constant sum follows from our theorem of 10 December in a few lines. T. Khandhawit asked it on [10 December 2026](https://arxiv.org/abs/2612.17520) (Conjecture 4.3), and AFTD published it first, in [Lean, on 15 December](https://github.com/rainwangphy/aftd-platform/blob/2f4c161e0b1084174852b7286c6a0499869414f6/lean/AFTD/Kb/Tcs/ConstantDistancePotentialPlanarRigidity.lean). Our Lean version is from 24 December.
 
 **Known before.** The equivalence of the conjecture and the system, the case of equal distances from the centre, and the fact that regular polygons do have a constant sum.
 
