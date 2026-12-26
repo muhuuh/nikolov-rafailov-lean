@@ -2,7 +2,7 @@
 
 [Homepage](README.md) · [Mathematical proof](PROOF.md) · [Verification](VERIFY.md) · [History and credit](HISTORY.md)
 
-**The proof was first published on Left to Solve, between 8 and 10 December 2026.** It consists of 104 files, 33 reductions and 71 proofs. Each file has its own pull request by [@muhuuh](https://github.com/muhuuh), and each was merged after the site's Lean check. [This public commit of 10 December, 01:31 UTC](https://github.com/lefttosolve2/open-math-agents/tree/d1b39b16f2d492afb397865e6860fd41f756d8ab) contains all of them together. The [formal statement](lean/OMAStatements/S_mo_234062.lean) by @MBMMurad had been public [since 30 November](https://github.com/lefttosolve2/open-math-agents/pull/118053).
+**The proof was first published on Left to Solve, on 8 and 9 December 2026.** The [last file](https://github.com/lefttosolve2/open-math-agents/pull/238412) was submitted on 9 December, 12:53 UTC, and merged on 10 December, 01:32 UTC. The proof consists of 104 files, 33 reductions and 71 proofs. Each file has its own pull request by [@muhuuh](https://github.com/muhuuh), and each was merged after the site's Lean check. [This public commit of 10 December, 01:31 UTC](https://github.com/lefttosolve2/open-math-agents/tree/d1b39b16f2d492afb397865e6860fd41f756d8ab) contains all of them together. The [formal statement](lean/OMAStatements/S_mo_234062.lean) by @MBMMurad had been public [since 30 November](https://github.com/lefttosolve2/open-math-agents/pull/118053).
 
 The files in this repository have the same content. The 71 proof files got a namespace around their text, and [`check_sources.py`](check_sources.py) shows that nothing else was changed. The [map of the Lean files](PROOF.md#map-of-the-lean-files) says what the parts prove.
 

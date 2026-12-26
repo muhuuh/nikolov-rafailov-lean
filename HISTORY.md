@@ -12,22 +12,23 @@ All times are UTC.
 | 19 March 2016 | Suracha Bosunoi asks on MathOverflow how to solve the system of equations behind it, for every number of unknowns. | [Question 234062](https://mathoverflow.net/questions/234062) |
 | 2017 | N. Bosuwan and P. Ruengrot show that the conjecture and the system say the same, and prove special cases. | [Article](https://doi.org/10.2306/scienceasia1513-1874.2017.43.267) |
 | 30 November 2026 | Left to Solve publishes the question as an open problem, with a formal statement by @MBMMurad. | [Problem page](https://lefttosolve.com/p/mo-234062) · [Statement PR 118053](https://github.com/lefttosolve2/open-math-agents/pull/118053) |
-| 8 December 2026, 18:01 | **The first part of our proof is public.** | [PR 228662](https://github.com/lefttosolve2/open-math-agents/pull/228662) |
-| 10 December 2026, 01:32 | **The proof is complete and public.** The last of its 104 files are merged. | [All 104 files at that moment](https://github.com/lefttosolve2/open-math-agents/tree/d1b39b16f2d492afb397865e6860fd41f756d8ab) · [Last PR 238412](https://github.com/lefttosolve2/open-math-agents/pull/238412) · [Every file with its date](SOURCES.md) |
+| 8 December 2026, 17:48 | **The first part of our proof is public.** | [PR 228662](https://github.com/lefttosolve2/open-math-agents/pull/228662) |
+| 9 December 2026, 12:53 | **The proof is complete and public.** The last of its 104 files is submitted as a pull request. | [Last PR 238412](https://github.com/lefttosolve2/open-math-agents/pull/238412) · [Every file with its pull request](SOURCES.md) |
+| 10 December 2026, 01:32 | Left to Solve merges the last files. | [All 104 files at that moment](https://github.com/lefttosolve2/open-math-agents/tree/d1b39b16f2d492afb397865e6860fd41f756d8ab) |
 | 10 December 2026, 11:00 | Left to Solve records the problem as solved by @muhuuh. | [Problem page](https://lefttosolve.com/p/mo-234062) |
 | 25 December 2026 | This repository collects the 104 files in one project. It adds the final theorem for points and circles, the statement on fewer points, the pages and the pictures. | [`lean/System.lean`](lean/System.lean) · [`lean/Circle.lean`](lean/Circle.lean) |
 
 **The original and this repository.** The proof was published on Left to Solve in 104 separate files, because that site accepts large proofs only in parts. Each part was merged after the site's own Lean check. The files here are exact copies. The 71 proof files only got a name around their content so that they fit into one project. [SOURCES.md](SOURCES.md) lists every file with its original pull request, and [a script](check_sources.py) compares them. On 19 December, another contributor replaced three of the files on Left to Solve by shorter versions. This repository keeps the originals.
 
-**Equations and distances.** On 10 December the theorem was public in the form of the equations. The step from the constant sum to the equations is a [short calculation](PROOF.md#1-from-the-constant-sum-to-equations), known since 2017. Its Lean version is from 24 December.
+**Equations and distances.** On 9 December the theorem was public in the form of the equations. The step from the constant sum to the equations is a [short calculation](PROOF.md#1-from-the-constant-sum-to-equations), known since 2017. Its Lean version is from 24 December.
 
 ## What can be credited to this work?
 
 "New" on these pages means new as far as we know, with the date of the first publication.
 
-**The conjecture and the system of equations, for every number of points.** The first complete proof that we know of, public since 10 December 2026. We searched GitHub, arXiv, Zenodo, Palomar, OpenAlex and the web on 24 December 2026. We have not searched MathSciNet, Google Scholar, or Chinese and Russian sources, and no specialist has reviewed the priority claim.
+**The conjecture and the system of equations, for every number of points.** The first complete proof that we know of, public since 9 December 2026. We searched GitHub, arXiv, Zenodo, Palomar, OpenAlex and the web on 24 December 2026. We have not searched MathSciNet, Google Scholar, or Chinese and Russian sources, and no specialist has reviewed the priority claim.
 
-**Fewer points.** That fewer points can never give a constant sum follows from our theorem of 10 December in a few lines. T. Khandhawit asked it on [10 December 2026](https://arxiv.org/abs/2612.17520) (Conjecture 4.3), and AFTD published it first, in [Lean, on 15 December](https://github.com/rainwangphy/aftd-platform/blob/2f4c161e0b1084174852b7286c6a0499869414f6/lean/AFTD/Kb/Tcs/ConstantDistancePotentialPlanarRigidity.lean). Our Lean version is from 24 December.
+**Fewer points.** That fewer points can never give a constant sum follows from our theorem of 9 December in a few lines. T. Khandhawit asked it on [10 December 2026](https://arxiv.org/abs/2612.17520) (Conjecture 4.3), and AFTD published it first, in [Lean, on 15 December](https://github.com/rainwangphy/aftd-platform/blob/2f4c161e0b1084174852b7286c6a0499869414f6/lean/AFTD/Kb/Tcs/ConstantDistancePotentialPlanarRigidity.lean). Our Lean version is from 24 December.
 
 **Known before.** The equivalence of the conjecture and the system, the case of equal distances from the centre, and the fact that regular polygons do have a constant sum.
 

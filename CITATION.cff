@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-message: "The proof was first published on Left to Solve between 8 and 10 December 2026. This repository collects it. See HISTORY.md."
+message: "The proof was first published on Left to Solve on 8 and 9 December 2026. This repository collects it. See HISTORY.md."
 title: "Regular polygons from constant sums of powers of distances: a proof of the Nikolov–Rafailov conjecture for every number of points"
 type: software
 authors:
   - family-names: "Hornung"
     given-names: "Valentin"
     website: "https://github.com/muhuuh"
-date-released: "2026-12-10"
+date-released: "2026-12-09"
 version: "1.0.0"
 doi: "10.5281/zenodo.25603672"
 repository-code: "https://github.com/muhuuh/nikolov-rafailov-lean"
@@ -18,7 +18,7 @@ abstract: >-
   regular n-gon with the same centre. The proof covers every n and every circle.
   It solves the equivalent system of equations of MathOverflow question 234062
   for every number of unknowns. The complete proof has been public since
-  10 December 2026.
+  9 December 2026.
 keywords:
   - Nikolov–Rafailov conjecture
   - regular polygon

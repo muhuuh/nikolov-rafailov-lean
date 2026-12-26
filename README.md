@@ -10,12 +10,12 @@ For three points the power is 4. Take an equilateral triangle whose corners are 
 
 **New in this work** ([what "new" means](HISTORY.md#what-can-be-credited-to-this-work))
 
-**This is the first complete proof that we know of. It has been public since 10 December 2026.**
+**This is the first complete proof that we know of. It has been public since 9 December 2026.**
 
 - **The conjecture for every number of points**, wherever the points lie: inside the circle, on it or outside, at equal or different distances from the centre.
 - **The system of equations behind it.** Suracha Bosunoi asked on MathOverflow in 2016 how to solve it. We solve it for every number of unknowns, also when some of them are equal.
 
-We found the proof ourselves, between 7 and 9 December 2026. On Left to Solve, where it was published, it is stated as the equivalent system of equations. The short step from the circle to the equations, known since 2017, was added in Lean on 24 December. This repository contains all original files: [the problem and its solution](https://lefttosolve.com/p/mo-234062) · [first pull request, 8 December](https://github.com/lefttosolve2/open-math-agents/pull/228662) · [last pull request, 10 December](https://github.com/lefttosolve2/open-math-agents/pull/238412) · [all 104 files as they stood that night](https://github.com/lefttosolve2/open-math-agents/tree/d1b39b16f2d492afb397865e6860fd41f756d8ab) · [each file with its date](SOURCES.md)
+We found the proof ourselves, between 7 and 9 December 2026. On Left to Solve, where it was published, it is stated as the equivalent system of equations. The short step from the circle to the equations, known since 2017, was added in Lean on 24 December. This repository contains all original files: [the problem and its solution](https://lefttosolve.com/p/mo-234062) · [first pull request, 8 December](https://github.com/lefttosolve2/open-math-agents/pull/228662) · [last pull request, 9 December](https://github.com/lefttosolve2/open-math-agents/pull/238412) · [all 104 files after the last merge](https://github.com/lefttosolve2/open-math-agents/tree/d1b39b16f2d492afb397865e6860fd41f756d8ab) · [each file with its date](SOURCES.md)
 
 [Illustrated guide](ONE_PAGER.md) · [Full mathematical proof](PROOF.md) · [Verify in Lean](VERIFY.md) · [History and credit](HISTORY.md) · [DOI 10.5281/zenodo.25603672](https://doi.org/10.5281/zenodo.25603672)
 
@@ -95,8 +95,8 @@ Here `W` is the set of points, and `regularPolygon n c u` is the regular polygon
 
 | Result | Lean theorem | Public since |
 |---|---|---|
-| The system of equations, for every n | [`system`](lean/System.lean#L81) | 10 December 2026, as [104 merged files](SOURCES.md) |
-| **The conjecture**, for every n ≥ 3 | [`conjecture`](lean/Circle.lean#L166) | 10 December through the equations. The step from the circle to the equations, a [short calculation](PROOF.md#1-from-the-constant-sum-to-equations), is in Lean since 24 December |
+| The system of equations, for every n | [`system`](lean/System.lean#L81) | 9 December 2026, as [104 files](SOURCES.md) |
+| **The conjecture**, for every n ≥ 3 | [`conjecture`](lean/Circle.lean#L166) | 9 December through the equations. The step from the circle to the equations, a [short calculation](PROOF.md#1-from-the-constant-sum-to-equations), is in Lean since 24 December |
 | The same for points that may coincide, n ≥ 2 | [`regular_of_constant`](lean/Circle.lean#L137) | 25 December 2026 |
 | Fewer points can never give a constant sum | [`all_centre_of_constant`](lean/Circle.lean#L275) | 25 December 2026 |
 | The regular n-gon does give a constant sum (this was known) | [`constant_of_regular`](lean/Circle.lean#L196) | 25 December 2026 |
@@ -125,7 +125,7 @@ If you find an error or an earlier proof, please open an issue.
 | [`lean/Steps/R2_H2.lean`](lean/Steps/R2_H2.lean) | Step 2, and step 4 except for the integrals |
 | [`lean/Steps/`](lean/Steps) | The other 69 files: integrals and certificates for step 4 ([map](PROOF.md#map-of-the-lean-files)) |
 | [`lean/OMAStatements/`](lean/OMAStatements), [`lean/OMAReductions/`](lean/OMAReductions) | The statement of the system, and the 33 files that say how the parts fit together |
-| [SOURCES.md](SOURCES.md) | Every original file of 8 to 10 December with its pull request and date |
+| [SOURCES.md](SOURCES.md) | Every original file of 8 and 9 December with its pull request and the date of its merge |
 | [VERIFY.md](VERIFY.md) · [verify.py](verify.py) · [verification/](verification/lean.txt) | How to check everything, and the recorded run |
 | [HISTORY.md](HISTORY.md) | Dates, credit and how the proof was found |
 
